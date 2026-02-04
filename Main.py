@@ -1,1 +1,1 @@
-print(testspec)
+print(1)
