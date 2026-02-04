@@ -1,1 +1,1 @@
-print(10)
+pringit remote -vt(10)
